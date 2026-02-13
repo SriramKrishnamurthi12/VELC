@@ -1,0 +1,4 @@
+project_id = "azccpfarkrddjnnggeld"
+
+[functions.send-contact-form]
+verify_jwt = false
